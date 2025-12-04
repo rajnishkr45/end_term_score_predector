@@ -1,0 +1,55 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment folders
+venv/
+.venv/
+ENV/
+env/
+.ENV/
+.env/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Logs and databases
+*.log
+*.sqlite3
+
+# IDE / Editor files
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Python cache
+*.pyo
+*.pyd
+
+# Environment variables file
+*.env
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Test cache
+.pytest_cache/
+coverage.xml
+htmlcov/
+
+# MyPy cache
+.mypy_cache/
+.dmypy.json
+
+# Others
+*.db
+*.pid
